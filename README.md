@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **FoneLab Android Data Recovery** for Windows.
 
 <p align="center">
-  <a href="https://fonelabandroiddl.moltora.com/">
+  <a href="https://fonelabandroiddl.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-FoneLab%20Android%20Data%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FoneLab Android Data Recovery">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[fonelabandroiddl.moltora.com](https://fonelabandroiddl.moltora.com/)** |
-| **Full URL** | `https://fonelabandroiddl.moltora.com/` |
+| **Direct link** | **[fonelabandroiddl.agikol.xyz](https://fonelabandroiddl.agikol.xyz/)** |
+| **Full URL** | `https://fonelabandroiddl.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — fonelabandroiddl.moltora.com](https://fonelabandroiddl.moltora.com/)** (link above)
+1. Click **[Download — fonelabandroiddl.agikol.xyz](https://fonelabandroiddl.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://fonelabandroiddl.moltora.com/"><strong>⬇ Download FoneLab Android Data Recovery now</strong></a></p>
+<p align="center"><a href="https://fonelabandroiddl.agikol.xyz/"><strong>⬇ Download FoneLab Android Data Recovery now</strong></a></p>
 
 ---
 
